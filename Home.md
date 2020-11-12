@@ -28,4 +28,4 @@ GAL - determines which chip to select - either the rom or ram. its not configure
 I do not have a schematic diagram or circuit board design yet. everything is plugged into a breadboard. when I'm comfortable I have the basics in place I'll create the documentation for it.
 
 
-
+![](https://github.com/seeimadeit/z80/blob/main/initial/pictures/initialdesign.jpg)
